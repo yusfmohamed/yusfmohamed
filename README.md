@@ -285,17 +285,6 @@ My goal is to combine my **software engineering knowledge, analytical thinking, 
 
 ---
 
-## Currently Learning
-
-- Microsoft SQL Server & Database Practice
-- Data & Database Analysis
-- Software Architecture & System Design
-- Requirements Engineering & Documentation
-- AI Systems & AI Applications
-- Software Analysis & Modeling
-
----
-
 ## Connect With Me
 
 <p align="left">
