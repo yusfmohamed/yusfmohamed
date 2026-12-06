@@ -1,308 +1,203 @@
-# Hi, I'm Youssef Atteya
+# Hi, I'm Youssef Mohamed 👋
 
-**Software Engineering Student | Software Analysis & System Design | UI/UX & Graphic Design**
+### Software Engineering Student | Aspiring Data Engineer | UI/UX & Graphic Designer
 
-Software Engineering student at **Egyptian Chinese University**  
-Cairo, Egypt  
-Building and analyzing software through university projects, internships, and personal applications.
+I'm a Software Engineering student passionate about building software solutions, working with data, and understanding how technology supports businesses.
 
-Interested in **Requirements Engineering, UML, Software Analysis, System Design, Databases, and AI Systems**.
+I have a foundation in **Software Engineering, Programming, Databases, and IT Infrastructure**, with hands-on experience through university projects, internships, and technical training.
 
----
-
-## About Me
-
-I'm a **Software Engineering student** with a strong foundation in software engineering, software analysis, system design, requirements, databases, and application development.
-
-I'm particularly interested in the **analysis and design side of software engineering** — understanding problems, gathering requirements, modeling systems, designing solutions, and translating ideas into functional digital products.
-
-I also have hands-on development experience, which helps me understand how software systems are implemented and communicate effectively with developers and technical teams.
-
-- **Software Analysis** — System Analysis, Requirements & Software Design
-- **UML & Modeling** — Use Case, Class, Activity & Sequence Diagrams
-- **Requirements Engineering** — Requirements Gathering & Documentation
-- **System Design** — Software Architecture & System Structure
-- **Databases** — SQL & Microsoft SQL Server
-- **Software Development** — Web & Mobile Development
-- **AI** — Artificial Intelligence & AI Models Fundamentals
-- **Data Science** — Fundamental Concepts
-- **Networking & IT** — Fundamentals
-- **UI/UX Design** — Figma & User-Centered Design
-- **Graphic Design** — Photoshop, Illustrator & Creative Tools
-- **Collaboration** — Teamwork & Client/Stakeholder Communication
+Currently focusing on **Data Engineering**, developing my skills in Python, Pandas, Microsoft SQL Server, ETL fundamentals, and data pipelines.
 
 ---
 
-## Software Engineering
+## 🚀 What I Do
 
-My main software engineering interests include:
-
-- Requirements Engineering
-- Requirements Gathering
-- Software & System Analysis
-- UML Modeling
-- Software Architecture
-- System Design
-- Database Design & SQL
-- Software Testing
-- Technical Documentation
-- Software Development Life Cycle (SDLC)
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- Team Collaboration & Problem Solving
+- 📊 **Data Engineering:** Python, Pandas, SQL, ETL Fundamentals, and Data Pipelines.
+- 💻 **Software Engineering:** Programming fundamentals, OOP, Data Structures, and System Design.
+- 🌐 **Software Development:** Web and Mobile Application Development.
+- 📱 **Mobile Development:** React Native, Expo, and Flutter.
+- ⚙️ **Automation:** Python Automation and RPA Fundamentals.
+- 🗄️ **Database Technologies:** Microsoft SQL Server, SQL Queries, and Database Administration Fundamentals.
+- 🎨 **UI/UX Design:** User Interface Design, User Experience, and Figma.
+- 🖌️ **Graphic Design:** Visual Identity, Digital Artwork, Photo Editing, and Creative Design.
 
 ---
 
-## Technical Skills
+## 🧠 Technical Skills
 
 ### Programming Languages
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge\&logo=csharp\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \</p>
 
-### Web Development
+### Data Engineering & Data Technologies
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
-</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python_Data_Processing-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python_Data_Processing-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/ETL-4479A1?style=for-the-badge](https://img.shields.io/badge/ETL-4479A1?style=for-the-badge)"/> \</p>
 
-### Mobile Development
+- Python for Data Processing
+- Pandas and DataFrames
+- Jupyter Notebook
+- Microsoft SQL Server
+- SQL Queries and Data Manipulation
+- ETL Fundamentals
+- Data Pipeline Fundamentals
+- Data Cleaning and Transformation
+- Database Design and Administration Fundamentals
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
-</p>
+### Web & Mobile Development
 
-### Databases & Development Tools
+\<p align="left">   \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/> \</p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-</p>
+### IT, Automation & Development Tools
 
----
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge\&logo=powershell\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/>
+\</p>
 
-## AI & Data
+- Python Automation and RPA Fundamentals
+- IT Infrastructure Fundamentals
+- Data Center Concepts
+- Server and Storage Fundamentals
+- Networking Fundamentals
+- CRM Systems Exposure
+- Database Administration Fundamentals
+- Web Development
 
-I'm interested in understanding how **AI can be integrated into software products and business systems**.
+### UI/UX & Graphic Design
 
-- Artificial Intelligence Fundamentals
-- AI Models Concepts
-- Data Science Fundamentals
-- AI Integration Concepts
-- AI Applications in Software Systems
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge\&logo=adobephotoshop\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge\&logo=adobeillustrator\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge\&logo=adobeaftereffects\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge\&logo=adobepremierepro\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge\&logo=blender\&logoColor=white)"/>
+\</p>
 
-My focus is on understanding **how AI systems work, where they can be applied, and how they fit into software products and business requirements**.
+I have a strong background in UI/UX and graphic design, with experience in:
 
----
-
-## Featured Projects
-
-### Bank El Haz — Multiplayer Property Game
-
-A real-time multiplayer property-trading game inspired by classic board games and adapted with an Egyptian theme.
-
-**Tech:** React · TypeScript · Node.js · Fastify · Socket.io
-
-- Multiplayer gameplay supporting up to 6 players
-- Shared TypeScript game rules engine
-- Server-authoritative game logic
-- Real-time state synchronization
-- Player reconnect handling
-- Property ownership, rent, trading, and in-game interactions
-- Monorepo architecture separating the game engine, server, and frontend
-- Structured game requirements and system logic
-- Interactive React/Vite game interface
-
-[View Repository](https://github.com/yusfmohamed/Bank-El-Haz-Game)
+- User Interface and User Experience Design
+- Wireframing and Prototyping
+- User Flows and Application Interfaces
+- Visual Identity and Branding
+- Digital Artwork and Advertising
+- Photography and Image Editing
+- 3D Design and Visual Content
 
 ---
 
-### Robot Tracking Application
+## 📂 Featured Projects
 
-A mobile tracking application developed as part of a university engineering project and connected to a physical robot.
+### 🏛️ University Management System — Data Engineering Project
 
-**Tech:** Expo · React Native
+A database-driven university system designed to explore data management and practical Data Engineering concepts.
 
-- Developed the mobile tracking interface
-- Connected the application to a physical robot
-- Collaborated with a multidisciplinary engineering team
-- Combined software and mechatronics concepts
-- Worked with software requirements related to the physical system
-- **Ranked 1st in the university showcase**
+**Technologies:** Python · Pandas · Microsoft SQL Server · SQL
 
----
+- Designed and populated a relational university database.
+- Worked with Students, Departments, Courses, Enrollments, and Grades.
+- Generated and managed realistic datasets.
+- Practiced SQL queries, JOINs, aggregations, and window functions.
+- Explored data processing and transformation using Python.
+- Building practical experience with data workflows and ETL concepts.
 
-### DevLance
+### 📊 Data Structure Visualizer
+
+An interactive educational application designed to visualize fundamental data structures through interactive demonstrations.
+
+**Technologies:** Python · Tkinter · Pygame
+
+- Stack and Queue Visualization.
+- Circular Queue.
+- Linked Lists.
+- Tower of Hanoi.
+- Interactive learning experience.
+- Applied programming fundamentals and problem-solving.
+
+### 📱 DevLance — Freelancing Mobile Application
 
 A mobile freelancing platform concept designed to connect developers with clients.
 
-**Tech:** Flutter · Dart · Figma
+**Technologies:** Flutter · Dart · Figma
 
-- Defined application functionality and user flows
-- Designed UI/UX flows using Figma
-- Developed the frontend using Flutter
-- Created developer and client-oriented interfaces
-- Focused on usability, navigation, and user experience
-- Translated system requirements into application interfaces
-
-**Role:** Front-End Developer / UI/UX Designer
+- Designed application interfaces and user flows.
+- Created UI/UX prototypes using Figma.
+- Developed frontend interfaces using Flutter.
+- Designed client and developer experiences.
+- Focused on usability and application navigation.
 
 ---
 
-### Data Structure Visualizer
+## 🏢 IT & Professional Experience
 
-An interactive educational application designed to visualize fundamental data structures in a game-inspired environment.
+Through internships, university projects, and technical training, I have gained exposure to different areas of Information Technology.
 
-**Tech:** Python · Tkinter · Pygame
+**Areas of Experience & Training:**
 
-- Stack visualization
-- Queue & Circular Queue
-- Linked List
-- Tower of Hanoi
-- Designed interactive application flows
-- Applied software engineering and problem-solving concepts
+- 🖥️ Data Center Infrastructure and IT Operations.
+- 🌐 Web Development and Application Technologies.
+- 🗄️ Database Administration and Microsoft SQL Server.
+- ⚙️ Python Automation and RPA Fundamentals.
+- 📊 Data Science and Data Processing Fundamentals.
+- 🧩 CRM Systems and Business Technology.
+- 🔌 Networking, Servers, and IT Infrastructure.
 
----
+**Training & Internships:**
 
-## Experience
-
-### El Sewedy Cables — Information Technology Training Course
-
-**Aug – Sep 2026 · Cairo, Egypt**
-
-Lecture-based specialized IT training covering:
-
-- Data center infrastructure
-- Computer hardware fundamentals
-- Servers and storage systems
-- IT infrastructure
-- Networking fundamentals
-- General IT infrastructure concepts
+- **Attijariwafa Bank** — Back-End Web Development Internship (2025).
+- **Egyptian Chinese University** — Front-End Web Development Internship (2025).
+- **BAPETCO** — IT, Networking, Data Science, and AI Training (2026).
+- **El Sewedy Cables** — IT Infrastructure and Data Center Training (2026).
 
 ---
 
-### BAPETCO — Information Technology Intern
+## 📜 Certifications & Learning
 
-**Aug – Sep 2026 · Cairo, Egypt**
-
-Training covering:
-
-- Data Science fundamentals
-- Artificial Intelligence fundamentals
-- AI models concepts and applications
-- Networking fundamentals
-- IT infrastructure
-- Network administration fundamentals
+- Microsoft SQL Server Certifications.
+- Software Engineering Fundamentals.
+- Python Programming and Data Processing.
+- Data Engineering and ETL Fundamentals.
+- IT Infrastructure and Networking Training.
 
 ---
 
-### Attijariwafa Bank — Back-End Web Developer Intern
+## 🎯 Currently Learning
 
-**Aug 2025 · Cairo, Egypt**
+My current learning direction is **Data Engineering**.
 
-- Developed and tested backend components using **Python**
-- Worked with **Microsoft SQL Server**
-- Queried and managed application data
-- Applied database and software development practices
-- Collaborated with a professional development team
-- Gained exposure to backend systems and database operations in a banking environment
+I'm focusing on strengthening my technical foundation through:
 
----
+- Advanced Python and Pandas.
+- SQL and Database Management.
+- Data Cleaning and Transformation.
+- ETL Processes.
+- Data Pipelines.
+- Practical Data Engineering Projects.
 
-### Egyptian Chinese University — Front-End Web Developer Intern
-
-**Jun – Jul 2025 · Cairo, Egypt**
-
-- Developed responsive user interfaces using **HTML, CSS, and JavaScript**
-- Worked with website structure and frontend functionality
-- Applied usability and user experience principles
-- Gained practical experience with frontend development workflows
+My long-term goal is to become a qualified Data Engineer while continuing to develop my Software Engineering and automation skills.
 
 ---
 
-## Design Background
+## 🤝 Connect With Me
 
-Alongside software engineering, I have **6+ years of professional graphic design experience**, starting in 2020.
-
-My design background includes work in:
-
-- Graphic Design
-- UI/UX Design
-- Photography & Image Editing
-- 3D / CGI
-- Video & Visual Content
-- Promotional & Marketing Artwork
-- Seniors Kits & Graduation Designs
-- Artist & Event Visuals
-
-I've worked on visual projects for artists, agencies, brands, and events, combining creative direction with technical and user-focused thinking.
-
-### Creative Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/yusfmohamed](https://github.com/yusfmohamed)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/yusfatteya/](https://www.linkedin.com/in/yusfatteya/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.behance.net/yusf4u](https://www.behance.net/yusf4u)">
+&#x20;   \<img src="[https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge\&logo=behance\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/yusf4u/](https://www.instagram.com/yusf4u/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
-## Career Interests
-
-I'm currently exploring opportunities in areas such as:
-
-- **Software / Systems Analysis**
-- **Requirements Engineering**
-- **Business Analysis**
-- **Business Systems Analysis**
-- **Software & System Design**
-- **Database & Data Analysis**
-- **AI Business / Systems Analysis**
-- **Digital Transformation**
-- **Technology & Digital Products**
-
-My goal is to combine my **software engineering knowledge, analytical thinking, database skills, AI fundamentals, and design background** to help transform business and user requirements into well-designed software solutions.
-
----
-
-## Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/yusfatteya/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/yusfmohamed" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.behance.net/yusf4u" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/yusf4u/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
-
----
-
-**Thanks for visiting my profile.**
-```
+⭐ *Thanks for visiting my profile!*
