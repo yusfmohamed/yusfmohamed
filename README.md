@@ -1,4 +1,4 @@
-Youssef Atteya
+# **Youssef Atteya** 👋
 
 **Software Engineering Student | Aspiring Data Engineer | UI/UX & Graphic Designer**
 
@@ -6,7 +6,9 @@ I build practical software solutions across software engineering, data engineeri
 
 I have a foundation in software engineering fundamentals, programming, database systems, and IT infrastructure, supported by university projects, internships, and technical training. I also bring a strong creative background in UI/UX and graphic design.
 
-[LinkedIn](https://www.linkedin.com/in/yusfatteya/) · [GitHub](https://github.com/yusfmohamed) · [Behance](https://www.behance.net/yusf4u) · [Instagram](https://www.instagram.com/yusf4u/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusfatteya/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yusfmohamed)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/yusf4u)
 
 ---
 
@@ -15,8 +17,6 @@ I have a foundation in software engineering fundamentals, programming, database 
 **Data Engineering:** Python, Pandas, Jupyter Notebook, Microsoft SQL Server, SQL queries, data cleaning, data transformation, ETL fundamentals, and data pipeline concepts.
 
 **Software Engineering:** Programming fundamentals, object-oriented programming, data structures, algorithms, software development lifecycle, system analysis, and database design.
-
-**Backend & Application Development:** Backend fundamentals, REST APIs, web development, React Native, Expo, Flutter, Dart, and application architecture.
 
 **Database Technologies:** Microsoft SQL Server, relational databases, database design, SQL queries, joins, aggregations, window functions, and database administration fundamentals.
 
@@ -28,15 +28,13 @@ I have a foundation in software engineering fundamentals, programming, database 
 
 ## 💻 Selected Projects
 
-| Project                          | What it demonstrates                                                                                                                                                                 | Technologies                              |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |
+| Project | What it demonstrates | Technologies |
+|---|---|---|
 | **University Management System** | Relational university database, realistic data generation, student enrollment and grading management, SQL queries, aggregations, window functions, and Python-based data processing. | Python, Pandas, Microsoft SQL Server, SQL |
-| **Data Structure Visualizer**    | Interactive educational application demonstrating fundamental data structures and algorithms, including Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi.               | Python, Tkinter, Pygame                   |
-| **DevLance**                     | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation.                                      | Flutter, Dart, Figma                      |
+| **Data Structure Visualizer** | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame |
+| **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma |
 
 ---
-
-## ⚙️ Technology Stack
 
 ## ⚙️ Technology Stack
 
@@ -55,7 +53,7 @@ I have a foundation in software engineering fundamentals, programming, database 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 
-**Backend & Application Development**
+**Website & Application Development**
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
@@ -88,7 +86,6 @@ I have a foundation in software engineering fundamentals, programming, database 
 Practical exposure to different IT environments through internships, technical training, and university projects.
 
 - **Attijariwafa Bank:** Backend development, Python scripting, Microsoft SQL Server, and database operations.
-- **Egyptian Chinese University:** Frontend web development and responsive interfaces.
 - **BAPETCO:** IT infrastructure, networking, data science, and AI fundamentals.
 - **El Sewedy Cables:** Data center infrastructure, hardware, servers, storage, and networking fundamentals.
 
