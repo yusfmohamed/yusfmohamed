@@ -30,8 +30,8 @@ I have a foundation in software engineering fundamentals, programming, database 
 
 | Project | What it demonstrates | Technologies |
 |---|---|---|
-| **Health Disease Analysis** | Health and disease dataset processing, data cleaning and transformation, relational data modeling, SQL queries, aggregations, and Python-based analysis of disease patterns and risk factors. | Python, Pandas, Microsoft SQL Server, SQL |
-| **Data Structure Visualizer** | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame |
+| **Health Disease Analysis**[Link:https://github.com/yusfmohamed/Heart-Disease-Analysis] | Health and disease dataset processing, data cleaning and transformation, relational data modeling, SQL queries, aggregations, and Python-based analysis of disease patterns and risk factors. | Python, Pandas, Microsoft SQL Server, SQL |
+| **Data Structure Visualizer**[Link:[https://github.com/yusfmohamed/Heart-Disease-Analysis](https://github.com/yusfmohamed/Data-Structure-Visualizer-Game)] | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame |
 | **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma |
 
 ---
