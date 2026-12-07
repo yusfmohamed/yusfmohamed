@@ -30,7 +30,7 @@ I have a foundation in software engineering fundamentals, programming, database 
 
 | Project | What it demonstrates | Technologies |
 |---|---|---|
-| **University Management System** | Relational university database, realistic data generation, student enrollment and grading management, SQL queries, aggregations, window functions, and Python-based data processing. | Python, Pandas, Microsoft SQL Server, SQL |
+| **Health Disease Analysis** | Health and disease dataset processing, data cleaning and transformation, relational data modeling, SQL queries, aggregations, and Python-based analysis of disease patterns and risk factors. | Python, Pandas, Microsoft SQL Server, SQL |
 | **Data Structure Visualizer** | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame |
 | **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma |
 
