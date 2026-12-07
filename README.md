@@ -14,25 +14,21 @@ I have a foundation in software engineering fundamentals, programming, database 
 
 ## 🧠 Core Strengths
 
-**Data Engineering:** Python, Pandas, Jupyter Notebook, Microsoft SQL Server, SQL queries, data cleaning, data transformation, ETL fundamentals, and data pipeline concepts.
-
-**Software Engineering:** Programming fundamentals, object-oriented programming, data structures, algorithms, software development lifecycle, system analysis, and database design.
-
-**Database Technologies:** Microsoft SQL Server, relational databases, database design, SQL queries, joins, aggregations, window functions, and database administration fundamentals.
-
-**Automation & IT:** Python automation, RPA fundamentals, CRM systems, IT infrastructure, data centers, networking, servers, and storage fundamentals.
-
-**UI/UX & Creative Design:** Figma, wireframing, prototyping, user flows, interface design, visual identity, graphic design, image editing, and 3D design.
+- **Data Engineering:** ETL pipelines, data cleaning and transformation, workflow orchestration, data streaming
+- **Databases:** SQL Server, database design, joins and window functions
+- **Software Engineering:** OOP, data structures, algorithms
+- **Automation & IT:** Python automation, networking, servers
+- **UI/UX Design:** Figma, wireframing, prototyping
 
 ---
 
 ## 💻 Selected Projects
 
-| Project | What it demonstrates | Technologies |
-|---|---|---|
-| **Health Disease Analysis**[Link:https://github.com/yusfmohamed/Heart-Disease-Analysis] | Health and disease dataset processing, data cleaning and transformation, relational data modeling, SQL queries, aggregations, and Python-based analysis of disease patterns and risk factors. | Python, Pandas, Microsoft SQL Server, SQL |
-| **Data Structure Visualizer**[Link:[https://github.com/yusfmohamed/Heart-Disease-Analysis](https://github.com/yusfmohamed/Data-Structure-Visualizer-Game)] | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame |
-| **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma |
+| Project | What it demonstrates | Technologies | Repo |
+|---|---|---|---|
+| **Heart Disease Analysis** | End-to-end data project: a modular Python ETL pipeline (extract, transform, load) that cleans and decodes a raw clinical dataset, followed by SQL analysis of disease rates by age, sex, and chest pain type, and exploratory analysis in Jupyter. | Python, Pandas, NumPy, SQL, Jupyter | [Link](https://github.com/yusfmohamed/Heart-Disease-Analysis) |
+| **Data Structure Visualizer** | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame | [Link](https://github.com/yusfmohamed/Data-Structure-Visualizer-Game) |
+| **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma | [Link](https://github.com/yusfmohamed/DevLance) |
 
 ---
 
@@ -52,6 +48,8 @@ I have a foundation in software engineering fundamentals, programming, database 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
 **Website & Application Development**
 
