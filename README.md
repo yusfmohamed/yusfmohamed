@@ -28,7 +28,7 @@ I have a foundation in software engineering, programming, database systems, IT i
 
 | Project | What it demonstrates | Technologies | Repo |
 |---|---|---|---|
-| **Heart Disease Analysis** | End-to-end data project: modular Python ETL pipeline, clinical dataset cleaning, SQL analysis of disease rates, and exploratory data analysis. | Python, Pandas, NumPy, SQL, Jupyter | [Link](https://github.com/yusfmohamed/Heart-Disease-Analysis) |
+| **Heart Diabetes Analysis** | An end-to-end project covering data analysis, data science and machine learning: from raw data to a model that estimates diabetes risk. | Python, Pandas, NumPy, Jupyter | [Link](https://github.com/yusfmohamed/Diabetes-Prediction) |
 | **Data Structure Visualizer** | Interactive educational application demonstrating Stack, Queue, Circular Queue, Linked List, and Tower of Hanoi. | Python, Tkinter, Pygame | [Link](https://github.com/yusfmohamed/Data-Structure-Visualizer-Game) |
 | **DevLance** | Mobile freelancing platform concept connecting developers with clients, including UI/UX design, application flows, and frontend implementation. | Flutter, Dart, Figma | [Link](https://github.com/yusfmohamed/DevLance) |
 
